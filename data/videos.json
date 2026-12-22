@@ -1,0 +1,320 @@
+[
+  {
+    "id": "seed-vinyasa-vienna",
+    "title": "Vienna Morning Vinyasa",
+    "subtitle": "Fließende Energie für den ganzen Tag — klar, stark und ohne Ausreden",
+    "description": "Ein dynamischer 20-Minuten-Vinyasa-Flow direkt aus Wien. Wir öffnen Schultern und Hüften, bauen Wärme auf und bringen Fokus in deinen Morgen — perfekt vor dem ersten Termin.",
+    "duration": 20,
+    "focus": "Vinyasa Flow",
+    "level": "Anfänger",
+    "isFree": true,
+    "coverImage": "images/anna-01.jpg",
+    "coverPos": "center 18%",
+    "videoUrl": "",
+    "spotifyUrl": "https://open.spotify.com/user/1121768677?si=BOuJuSaISGiVCGqzKA0l_g",
+    "spotifyLabel": "Anna Posch · Morning Vinyasa Beats",
+    "instructor": "Anna Posch",
+    "createdAt": "2026-12-18",
+    "looks": [
+      {
+        "name": "Sculpt Ribbed Longsleeve — Warm Oat",
+        "brand": "Alo Yoga",
+        "price": "88 €",
+        "url": "https://www.aloyoga.com"
+      },
+      {
+        "name": "Airbrush High-Waist Legging — Ivory",
+        "brand": "Alo Yoga",
+        "price": "118 €",
+        "url": "https://www.aloyoga.com"
+      },
+      {
+        "name": "PROlite Yogamatte — Charcoal",
+        "brand": "Manduka",
+        "price": "95 €",
+        "url": "https://eu.manduka.com"
+      }
+    ],
+    "chapters": [
+      {
+        "time": 0,
+        "label": "Ankommen & tiefe Atemführung"
+      },
+      {
+        "time": 210,
+        "label": "Katze-Kuh & Wirbelsäulen-Flow"
+      },
+      {
+        "time": 480,
+        "label": "Sonnengrüße A & Krieger-Sequenz"
+      },
+      {
+        "time": 920,
+        "label": "Sitzende Dehnung & Savasana"
+      }
+    ]
+  },
+  {
+    "id": "seed-pilates-core",
+    "title": "Sculpted Core & Posture Pilates",
+    "subtitle": "Präzises Mattentraining für tiefe Rumpfmuskulatur und elegante Haltung",
+    "description": "10 konzentrierte Minuten ohne Pause: Kontrollierte Pilates-Impulse für Bauch, Rücken und eine aufrechte, starke Haltung. Ideal als täglicher Booster.",
+    "duration": 10,
+    "focus": "Pilates",
+    "level": "Anfänger",
+    "isFree": true,
+    "coverImage": "images/anna-portrait.jpg",
+    "coverPos": "center 20%",
+    "videoUrl": "",
+    "spotifyUrl": "https://open.spotify.com/user/1121768677?si=BOuJuSaISGiVCGqzKA0l_g",
+    "spotifyLabel": "Poschstyle Pilates · Deep House",
+    "instructor": "Anna Posch",
+    "createdAt": "2026-12-16",
+    "looks": [
+      {
+        "name": "Align Tank Top — Espresso",
+        "brand": "lululemon",
+        "price": "68 €",
+        "url": "https://www.eu.lululemon.com"
+      },
+      {
+        "name": "Align High-Rise Pant 25\" — Bone",
+        "brand": "lululemon",
+        "price": "98 €",
+        "url": "https://www.eu.lululemon.com"
+      },
+      {
+        "name": "Bala Bangles 0,5 kg — Charcoal",
+        "brand": "Bala",
+        "price": "65 €",
+        "url": "https://shopbala.com"
+      }
+    ],
+    "chapters": [
+      {
+        "time": 0,
+        "label": "Core-Aktivierung & neutrales Becken"
+      },
+      {
+        "time": 150,
+        "label": "Hundred & Single Leg Stretch"
+      },
+      {
+        "time": 330,
+        "label": "Side-Lying Glutes & Waist"
+      },
+      {
+        "time": 480,
+        "label": "Swan Prep & Entspannung"
+      }
+    ]
+  },
+  {
+    "id": "seed-yoga-hiit",
+    "title": "Keine Ausreden! Yoga-HIIT Burn",
+    "subtitle": "45 Minuten Athletic Flow trifft hochintensives Bodyweight-Intervalltraining",
+    "description": "Deine Signature-Power-Einheit im Poschstyle Studio: Kraftvolle Vinyasa-Übergänge wechseln sich mit knackigen HIIT-Intervallen ab. Maximale Energie, starker Puls, klarer Kopf.",
+    "duration": 45,
+    "focus": "Yoga-HIIT",
+    "level": "Fortgeschritten",
+    "isFree": false,
+    "coverImage": "images/hero-studio.jpg",
+    "coverPos": "center 20%",
+    "videoUrl": "",
+    "spotifyUrl": "https://open.spotify.com/user/1121768677?si=BOuJuSaISGiVCGqzKA0l_g",
+    "spotifyLabel": "Keine Ausreden · High Energy Mix",
+    "instructor": "Anna Posch",
+    "createdAt": "2026-12-14",
+    "looks": [
+      {
+        "name": "Square-Neck Athletic Unitard — Noir",
+        "brand": "Adanola",
+        "price": "75 €",
+        "url": "https://adanola.com"
+      },
+      {
+        "name": "Oversized Studio Crew — Sand",
+        "brand": "Adanola",
+        "price": "68 €",
+        "url": "https://adanola.com"
+      },
+      {
+        "name": "Grip Studio Matte — Warm Sand",
+        "brand": "Liforme",
+        "price": "145 €",
+        "url": "https://liforme.com"
+      }
+    ],
+    "chapters": [
+      {
+        "time": 0,
+        "label": "Dynamisches Warm-up & Mobility"
+      },
+      {
+        "time": 480,
+        "label": "Runde 1: Athletic Sun Salutations"
+      },
+      {
+        "time": 1200,
+        "label": "Runde 2: Core & Cardio Intervals"
+      },
+      {
+        "time": 2100,
+        "label": "Deep Stretch & Cool-down"
+      }
+    ]
+  },
+  {
+    "id": "seed-evening-reset",
+    "title": "After-Hours Entspannung & Yin",
+    "subtitle": "Nervensystem beruhigen, Verspannungen lösen und tief durchatmen",
+    "description": "Nach einem intensiven Tag in der Stadt schalten wir bewusst einen Gang runter. Lang gehaltene Yin-Positionen öffnen Hüfte und unteren Rücken für erholsamen Schlaf.",
+    "duration": 20,
+    "focus": "Entspannung",
+    "level": "Anfänger",
+    "isFree": false,
+    "coverImage": "images/anna-photo-4.jpg",
+    "coverPos": "center 22%",
+    "videoUrl": "",
+    "spotifyUrl": "https://open.spotify.com/user/1121768677?si=BOuJuSaISGiVCGqzKA0l_g",
+    "spotifyLabel": "After-Hours · Slow Ambient",
+    "instructor": "Anna Posch",
+    "createdAt": "2026-12-12",
+    "looks": [
+      {
+        "name": "Oversized Wool Blazer — Espresso",
+        "brand": "Arket",
+        "price": "189 €",
+        "url": "https://www.arket.com"
+      },
+      {
+        "name": "Soft Modal Lounge Bralette — Noir",
+        "brand": "Oysho",
+        "price": "35,99 €",
+        "url": "https://www.oysho.com"
+      },
+      {
+        "name": "Leinen-Yogabolster — Sand",
+        "brand": "Lotuscrafts",
+        "price": "54,90 €",
+        "url": "https://www.lotuscrafts.eu"
+      }
+    ],
+    "chapters": [
+      {
+        "time": 0,
+        "label": "4-7-8 Atemübung im Liegen"
+      },
+      {
+        "time": 240,
+        "label": "Schmetterling & sanfte Vorbeuge"
+      },
+      {
+        "time": 600,
+        "label": "Taube links & rechts"
+      },
+      {
+        "time": 960,
+        "label": "Beine an der Wand & Ruhe"
+      }
+    ]
+  },
+  {
+    "id": "seed-pilates-full",
+    "title": "Long & Lean Full-Body Pilates",
+    "subtitle": "20 Minuten Fokus auf Beine, Gesäß und straffe Schulterlinie",
+    "description": "Saubere Ausführung, kontrolliertes Tempo und spürbares Brennen: Diese Pilates-Einheit formt den gesamten Körper ganz ohne Geräte.",
+    "duration": 20,
+    "focus": "Pilates",
+    "level": "Mittel",
+    "isFree": false,
+    "coverImage": "images/anna-social.jpg",
+    "coverPos": "center 18%",
+    "videoUrl": "",
+    "spotifyUrl": "https://open.spotify.com/user/1121768677?si=BOuJuSaISGiVCGqzKA0l_g",
+    "spotifyLabel": "Poschstyle Studio · Chic Groove",
+    "instructor": "Anna Posch",
+    "createdAt": "2026-12-10",
+    "looks": [
+      {
+        "name": "Open-Back Studio Top — Black",
+        "brand": "Varley",
+        "price": "65 €",
+        "url": "https://eu.varley.com"
+      },
+      {
+        "name": "Always High-Rise Legging — Espresso",
+        "brand": "Varley",
+        "price": "98 €",
+        "url": "https://eu.varley.com"
+      }
+    ],
+    "chapters": [
+      {
+        "time": 0,
+        "label": "Standing Roll-Down & Mobilisation"
+      },
+      {
+        "time": 270,
+        "label": "Plank-to-Pike & Arm-Sculpt"
+      },
+      {
+        "time": 630,
+        "label": "Glute Bridge & Pulsing Series"
+      },
+      {
+        "time": 960,
+        "label": "Mermaid Stretch & Finish"
+      }
+    ]
+  },
+  {
+    "id": "seed-express-hiit",
+    "title": "10-Minuten Express Yoga-HIIT",
+    "subtitle": "Kurz, knackig, effektiv — wenn wirklich nur 10 Minuten Zeit sind",
+    "description": "Keine Ausreden an vollen Tagen: In 10 Minuten bringst du deinen Kreislauf auf Touren, aktivierst deinen Core und gehst mit neuer Klarheit weiter.",
+    "duration": 10,
+    "focus": "Yoga-HIIT",
+    "level": "Mittel",
+    "isFree": false,
+    "coverImage": "images/anna-editorial-6.jpg",
+    "coverPos": "center 15%",
+    "videoUrl": "",
+    "spotifyUrl": "https://open.spotify.com/user/1121768677?si=BOuJuSaISGiVCGqzKA0l_g",
+    "spotifyLabel": "10-Min Express Power Beats",
+    "instructor": "Anna Posch",
+    "createdAt": "2026-12-08",
+    "looks": [
+      {
+        "name": "Ribbed Cropped Longsleeve — Warm Sand",
+        "brand": "Alo Yoga",
+        "price": "78 €",
+        "url": "https://www.aloyoga.com"
+      },
+      {
+        "name": "Relaxed Studio Pant — Crisp White",
+        "brand": "Alo Yoga",
+        "price": "115 €",
+        "url": "https://www.aloyoga.com"
+      }
+    ],
+    "chapters": [
+      {
+        "time": 0,
+        "label": "Quick Mobility & Atem"
+      },
+      {
+        "time": 140,
+        "label": "3 Power-Sonnengrüße"
+      },
+      {
+        "time": 360,
+        "label": "Core-Plank & Squat-Flow"
+      },
+      {
+        "time": 500,
+        "label": "Cool-down & Fokus"
+      }
+    ]
+  }
+]
