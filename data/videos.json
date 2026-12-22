@@ -1,320 +1,352 @@
 [
   {
-    "id": "seed-vinyasa-vienna",
-    "title": "Vienna Morning Vinyasa",
-    "subtitle": "Fließende Energie für den ganzen Tag — klar, stark und ohne Ausreden",
-    "description": "Ein dynamischer 20-Minuten-Vinyasa-Flow direkt aus Wien. Wir öffnen Schultern und Hüften, bauen Wärme auf und bringen Fokus in deinen Morgen — perfekt vor dem ersten Termin.",
-    "duration": 20,
-    "focus": "Vinyasa Flow",
-    "level": "Anfänger",
+    "id": "yt-6QgWPCnYgTw",
+    "youtubeId": "6QgWPCnYgTw",
+    "title": "45 Min Power Yoga | Sculpting with Weights",
+    "subtitle": "Ganzkörper-Sculpting mit leichten Gewichten — stark, kontrolliert & definiert",
+    "description": "Anna verbindet fließendes Power Yoga mit gezieltem Sculpting mit leichten Handgewichten. Perfekt für lange, definierte Muskeln und volle Präsenz auf der Matte.",
+    "duration": 45,
+    "durationText": "46:40",
+    "category": "Power & Sculpt",
+    "level": "Fortgeschritten",
+    "equipment": "Leichte Hanteln (optional)",
     "isFree": true,
-    "coverImage": "images/anna-01.jpg",
-    "coverPos": "center 18%",
-    "videoUrl": "",
-    "spotifyUrl": "https://open.spotify.com/user/1121768677?si=BOuJuSaISGiVCGqzKA0l_g",
-    "spotifyLabel": "Anna Posch · Morning Vinyasa Beats",
+    "featured": true,
+    "coverImage": "images/collect-01.jpg",
+    "coverPos": "center 20%",
+    "spotifyId": "03H5yfyXNIH4hbSDjkX8Zf",
+    "spotifyUrl": "https://open.spotify.com/playlist/03H5yfyXNIH4hbSDjkX8Zf",
+    "spotifyLabel": "New Baseline · Anna-Maria Posch",
     "instructor": "Anna Posch",
-    "createdAt": "2026-12-18",
     "looks": [
       {
-        "name": "Sculpt Ribbed Longsleeve — Warm Oat",
+        "name": "Sculpt Ribbed Set — Warm Sand",
         "brand": "Alo Yoga",
-        "price": "88 €",
+        "price": "148 €",
         "url": "https://www.aloyoga.com"
       },
       {
-        "name": "Airbrush High-Waist Legging — Ivory",
+        "name": "Bala Bangles 0,5 kg — Sand",
+        "brand": "Bala",
+        "price": "59 €",
+        "url": "https://shopbala.com"
+      }
+    ]
+  },
+  {
+    "id": "yt-noNpCcJe35w",
+    "youtubeId": "noNpCcJe35w",
+    "title": "30 Min Dynamic Yoga | Step by Step Sculpting",
+    "subtitle": "Fließender Full-Body-Flow mit bewusstem Aufbau für Kraft & Balance",
+    "description": "Schritt für Schritt tauchst du in eine dynamische Sculpting-Sequenz ein, die Core, Beine und Oberkörper harmonisch kräftigt.",
+    "duration": 30,
+    "durationText": "27:33",
+    "category": "Power & Sculpt",
+    "level": "Alle Level",
+    "equipment": "Nur Matte",
+    "isFree": true,
+    "featured": true,
+    "coverImage": "images/collect-02.jpg",
+    "coverPos": "center 20%",
+    "spotifyId": "1iqM3jO74uN6kIf225Pudr",
+    "spotifyUrl": "https://open.spotify.com/playlist/1iqM3jO74uN6kIf225Pudr",
+    "spotifyLabel": "April Flow · Anna-Maria Posch",
+    "instructor": "Anna Posch",
+    "looks": [
+      {
+        "name": "Airbrush High-Waist Legging — Espresso",
         "brand": "Alo Yoga",
         "price": "118 €",
         "url": "https://www.aloyoga.com"
-      },
+      }
+    ]
+  },
+  {
+    "id": "yt-unsilF1j6wo",
+    "youtubeId": "unsilF1j6wo",
+    "title": "10 Min Basic Yoga | Sonnengruß",
+    "subtitle": "Klarer Start in den Tag — klassischer Sonnengruß für frische Energie",
+    "description": "Keine Zeit für eine lange Klasse? In nur 10 Minuten weckst du Wirbelsäule, Atem und Fokus mit Annas modernem Sonnengruß-Flow.",
+    "duration": 10,
+    "durationText": "10:40",
+    "category": "Basic & Morning",
+    "level": "Anfänger",
+    "equipment": "Nur Matte",
+    "isFree": true,
+    "featured": true,
+    "coverImage": "images/collect-03.jpg",
+    "coverPos": "center 20%",
+    "spotifyId": "1iqM3jO74uN6kIf225Pudr",
+    "spotifyUrl": "https://open.spotify.com/playlist/1iqM3jO74uN6kIf225Pudr",
+    "spotifyLabel": "April Flow · Anna-Maria Posch",
+    "instructor": "Anna Posch",
+    "looks": [
       {
-        "name": "PROlite Yogamatte — Charcoal",
+        "name": "PROlite Yogamatte — Linen",
         "brand": "Manduka",
         "price": "95 €",
         "url": "https://eu.manduka.com"
       }
-    ],
-    "chapters": [
-      {
-        "time": 0,
-        "label": "Ankommen & tiefe Atemführung"
-      },
-      {
-        "time": 210,
-        "label": "Katze-Kuh & Wirbelsäulen-Flow"
-      },
-      {
-        "time": 480,
-        "label": "Sonnengrüße A & Krieger-Sequenz"
-      },
-      {
-        "time": 920,
-        "label": "Sitzende Dehnung & Savasana"
-      }
     ]
   },
   {
-    "id": "seed-pilates-core",
-    "title": "Sculpted Core & Posture Pilates",
-    "subtitle": "Präzises Mattentraining für tiefe Rumpfmuskulatur und elegante Haltung",
-    "description": "10 konzentrierte Minuten ohne Pause: Kontrollierte Pilates-Impulse für Bauch, Rücken und eine aufrechte, starke Haltung. Ideal als täglicher Booster.",
-    "duration": 10,
-    "focus": "Pilates",
-    "level": "Anfänger",
+    "id": "yt-vy5l0ArMTq0",
+    "youtubeId": "vy5l0ArMTq0",
+    "title": "25 Min Basic Yoga | Twist and Swing",
+    "subtitle": "Mobilisierende Twists für eine leichte Wirbelsäule & frischen Flow",
+    "description": "Sanfte Drehungen, fließende Übergänge und tiefe Atemzüge lösen Spannungen im Rücken und schenken dir neue Beweglichkeit.",
+    "duration": 25,
+    "durationText": "23:20",
+    "category": "Basic & Morning",
+    "level": "Alle Level",
+    "equipment": "Nur Matte",
     "isFree": true,
-    "coverImage": "images/anna-portrait.jpg",
+    "coverImage": "images/collect-04.jpg",
     "coverPos": "center 20%",
-    "videoUrl": "",
-    "spotifyUrl": "https://open.spotify.com/user/1121768677?si=BOuJuSaISGiVCGqzKA0l_g",
-    "spotifyLabel": "Poschstyle Pilates · Deep House",
+    "spotifyId": "3Kb0uS9rodfxSUtbA0g5bH",
+    "spotifyUrl": "https://open.spotify.com/playlist/3Kb0uS9rodfxSUtbA0g5bH",
+    "spotifyLabel": "We Move · Anna-Maria Posch",
     "instructor": "Anna Posch",
-    "createdAt": "2026-12-16",
-    "looks": [
-      {
-        "name": "Align Tank Top — Espresso",
-        "brand": "lululemon",
-        "price": "68 €",
-        "url": "https://www.eu.lululemon.com"
-      },
-      {
-        "name": "Align High-Rise Pant 25\" — Bone",
-        "brand": "lululemon",
-        "price": "98 €",
-        "url": "https://www.eu.lululemon.com"
-      },
-      {
-        "name": "Bala Bangles 0,5 kg — Charcoal",
-        "brand": "Bala",
-        "price": "65 €",
-        "url": "https://shopbala.com"
-      }
-    ],
-    "chapters": [
-      {
-        "time": 0,
-        "label": "Core-Aktivierung & neutrales Becken"
-      },
-      {
-        "time": 150,
-        "label": "Hundred & Single Leg Stretch"
-      },
-      {
-        "time": 330,
-        "label": "Side-Lying Glutes & Waist"
-      },
-      {
-        "time": 480,
-        "label": "Swan Prep & Entspannung"
-      }
-    ]
+    "looks": []
   },
   {
-    "id": "seed-yoga-hiit",
-    "title": "Keine Ausreden! Yoga-HIIT Burn",
-    "subtitle": "45 Minuten Athletic Flow trifft hochintensives Bodyweight-Intervalltraining",
-    "description": "Deine Signature-Power-Einheit im Poschstyle Studio: Kraftvolle Vinyasa-Übergänge wechseln sich mit knackigen HIIT-Intervallen ab. Maximale Energie, starker Puls, klarer Kopf.",
-    "duration": 45,
-    "focus": "Yoga-HIIT",
+    "id": "yt-LUyHfYzGyJY",
+    "youtubeId": "LUyHfYzGyJY",
+    "title": "15 Min Basic Yoga | Stretching Flow",
+    "subtitle": "Sanftes Ganzkörper-Dehnen nach dem Schreibtisch oder Workout",
+    "description": "15 Minuten pures Loslassen: Anna führt dich durch wohltuende Dehnungen für Hüften, Schultern und Beinrückseiten.",
+    "duration": 15,
+    "durationText": "15:04",
+    "category": "Stretch & Rest",
+    "level": "Alle Level",
+    "equipment": "Nur Matte",
+    "isFree": true,
+    "coverImage": "images/collect-05.jpg",
+    "coverPos": "center 20%",
+    "spotifyId": "6QIwyojP7xXR3Eqvfvn7Uz",
+    "spotifyUrl": "https://open.spotify.com/playlist/6QIwyojP7xXR3Eqvfvn7Uz",
+    "spotifyLabel": "Yin Yoga · Anna-Maria Posch",
+    "instructor": "Anna Posch",
+    "looks": []
+  },
+  {
+    "id": "yt-3oUMWgmToW0",
+    "youtubeId": "3oUMWgmToW0",
+    "title": "Power Yoga | Sweat Session Full Body",
+    "subtitle": "Kompakte, intensive Sweat-Session für Herz-Kreislauf & Core",
+    "description": "Wenn du richtig ins Schwitzen kommen willst: dynamische Übergänge, kraftvolle Flows und ein starkes Finish für den ganzen Körper.",
+    "duration": 20,
+    "durationText": "18:54",
+    "category": "HIIT & Core",
     "level": "Fortgeschritten",
-    "isFree": false,
-    "coverImage": "images/hero-studio.jpg",
+    "equipment": "Nur Matte",
+    "isFree": true,
+    "coverImage": "images/collect-06.jpg",
     "coverPos": "center 20%",
-    "videoUrl": "",
-    "spotifyUrl": "https://open.spotify.com/user/1121768677?si=BOuJuSaISGiVCGqzKA0l_g",
-    "spotifyLabel": "Keine Ausreden · High Energy Mix",
+    "spotifyId": "03H5yfyXNIH4hbSDjkX8Zf",
+    "spotifyUrl": "https://open.spotify.com/playlist/03H5yfyXNIH4hbSDjkX8Zf",
+    "spotifyLabel": "New Baseline · Anna-Maria Posch",
     "instructor": "Anna Posch",
-    "createdAt": "2026-12-14",
-    "looks": [
-      {
-        "name": "Square-Neck Athletic Unitard — Noir",
-        "brand": "Adanola",
-        "price": "75 €",
-        "url": "https://adanola.com"
-      },
-      {
-        "name": "Oversized Studio Crew — Sand",
-        "brand": "Adanola",
-        "price": "68 €",
-        "url": "https://adanola.com"
-      },
-      {
-        "name": "Grip Studio Matte — Warm Sand",
-        "brand": "Liforme",
-        "price": "145 €",
-        "url": "https://liforme.com"
-      }
-    ],
-    "chapters": [
-      {
-        "time": 0,
-        "label": "Dynamisches Warm-up & Mobility"
-      },
-      {
-        "time": 480,
-        "label": "Runde 1: Athletic Sun Salutations"
-      },
-      {
-        "time": 1200,
-        "label": "Runde 2: Core & Cardio Intervals"
-      },
-      {
-        "time": 2100,
-        "label": "Deep Stretch & Cool-down"
-      }
-    ]
+    "looks": []
   },
   {
-    "id": "seed-evening-reset",
-    "title": "After-Hours Entspannung & Yin",
-    "subtitle": "Nervensystem beruhigen, Verspannungen lösen und tief durchatmen",
-    "description": "Nach einem intensiven Tag in der Stadt schalten wir bewusst einen Gang runter. Lang gehaltene Yin-Positionen öffnen Hüfte und unteren Rücken für erholsamen Schlaf.",
+    "id": "yt-wG5dIi3JOw0",
+    "youtubeId": "wG5dIi3JOw0",
+    "title": "25 Min Dynamic Yoga | Power Sculpting",
+    "subtitle": "Einer der beliebtesten Flows — dynamisch, kraftvoll & elegant",
+    "description": "Fließende Kraftsequenzen formen den gesamten Körper ganz ohne Hektik — mit Annas typischer Mischung aus Präzision und Leichtigkeit.",
+    "duration": 25,
+    "durationText": "26:16",
+    "category": "Power & Sculpt",
+    "level": "Mittel",
+    "equipment": "Nur Matte",
+    "isFree": true,
+    "coverImage": "images/collect-07.jpg",
+    "coverPos": "center 20%",
+    "spotifyId": "1GctdjPscTcT3v5f6yYMPe",
+    "spotifyUrl": "https://open.spotify.com/playlist/1GctdjPscTcT3v5f6yYMPe",
+    "spotifyLabel": "Flow Now 23 · Anna-Maria Posch",
+    "instructor": "Anna Posch",
+    "looks": []
+  },
+  {
+    "id": "yt-8zjsOcfl6PY",
+    "youtubeId": "8zjsOcfl6PY",
+    "title": "25 Min Power Yoga | HIIT Flow",
+    "subtitle": "Yoga trifft HIIT — Puls hoch, Kopf frei, volle Energie",
+    "description": "Die perfekte Kombination aus Yoga-Flow und gezielten HIIT-Intervallen für maximale Ausdauer und einen klaren Kopf.",
+    "duration": 25,
+    "durationText": "27:53",
+    "category": "HIIT & Core",
+    "level": "Fortgeschritten",
+    "equipment": "Nur Matte",
+    "isFree": true,
+    "coverImage": "images/collect-08.jpg",
+    "coverPos": "center 20%",
+    "spotifyId": "03H5yfyXNIH4hbSDjkX8Zf",
+    "spotifyUrl": "https://open.spotify.com/playlist/03H5yfyXNIH4hbSDjkX8Zf",
+    "spotifyLabel": "New Baseline · Anna-Maria Posch",
+    "instructor": "Anna Posch",
+    "looks": []
+  },
+  {
+    "id": "yt-Q1YQd4zFoCQ",
+    "youtubeId": "Q1YQd4zFoCQ",
+    "title": "20 Min Basic Yoga | Rest Meditation",
+    "subtitle": "Nervensystem beruhigen, tief atmen und vollkommen ankommen",
+    "description": "Eine ruhige, erdende Praxis mit sanften Haltungen und Meditation — ideal am Abend oder an Tagen, an denen du einfach durchatmen möchtest.",
     "duration": 20,
-    "focus": "Entspannung",
-    "level": "Anfänger",
-    "isFree": false,
-    "coverImage": "images/anna-photo-4.jpg",
+    "durationText": "18:16",
+    "category": "Stretch & Rest",
+    "level": "Alle Level",
+    "equipment": "Matte & Decke",
+    "isFree": true,
+    "coverImage": "images/collect-09.jpg",
+    "coverPos": "center 20%",
+    "spotifyId": "6QIwyojP7xXR3Eqvfvn7Uz",
+    "spotifyUrl": "https://open.spotify.com/playlist/6QIwyojP7xXR3Eqvfvn7Uz",
+    "spotifyLabel": "Yin Yoga · Anna-Maria Posch",
+    "instructor": "Anna Posch",
+    "looks": []
+  },
+  {
+    "id": "yt-74ji637Afww",
+    "youtubeId": "74ji637Afww",
+    "title": "15 Min Dynamic Yoga | Quick Abs",
+    "subtitle": "Fokussierte Core-Einheit für tiefe Bauchmuskulatur & Stabilität",
+    "description": "Kurz, knackig und effektiv: 15 Minuten für ein starkes Zentrum — perfekt als Standalone-Session oder als Add-on nach einem Flow.",
+    "duration": 15,
+    "durationText": "16:39",
+    "category": "HIIT & Core",
+    "level": "Mittel",
+    "equipment": "Nur Matte",
+    "isFree": true,
+    "coverImage": "images/collect-10.jpg",
+    "coverPos": "center 20%",
+    "spotifyId": "3Kb0uS9rodfxSUtbA0g5bH",
+    "spotifyUrl": "https://open.spotify.com/playlist/3Kb0uS9rodfxSUtbA0g5bH",
+    "spotifyLabel": "We Move · Anna-Maria Posch",
+    "instructor": "Anna Posch",
+    "looks": []
+  },
+  {
+    "id": "yt-UY_h_0pFUnA",
+    "youtubeId": "UY_h_0pFUnA",
+    "title": "20 Min Power Yoga | Strong Arms",
+    "subtitle": "Gezielter Oberkörper- & Arm-Sculpt mit eigenem Körpergewicht",
+    "description": "Kraftvolle Planks, Chaturangas und fließende Arm-Sequenzen für definierte Schultern und Oberkörper-Stabilität.",
+    "duration": 20,
+    "durationText": "20:39",
+    "category": "Power & Sculpt",
+    "level": "Mittel",
+    "equipment": "Nur Matte",
+    "isFree": true,
+    "coverImage": "images/collect-03.jpg",
     "coverPos": "center 22%",
-    "videoUrl": "",
-    "spotifyUrl": "https://open.spotify.com/user/1121768677?si=BOuJuSaISGiVCGqzKA0l_g",
-    "spotifyLabel": "After-Hours · Slow Ambient",
+    "spotifyId": "03H5yfyXNIH4hbSDjkX8Zf",
+    "spotifyUrl": "https://open.spotify.com/playlist/03H5yfyXNIH4hbSDjkX8Zf",
+    "spotifyLabel": "New Baseline · Anna-Maria Posch",
     "instructor": "Anna Posch",
-    "createdAt": "2026-12-12",
-    "looks": [
-      {
-        "name": "Oversized Wool Blazer — Espresso",
-        "brand": "Arket",
-        "price": "189 €",
-        "url": "https://www.arket.com"
-      },
-      {
-        "name": "Soft Modal Lounge Bralette — Noir",
-        "brand": "Oysho",
-        "price": "35,99 €",
-        "url": "https://www.oysho.com"
-      },
-      {
-        "name": "Leinen-Yogabolster — Sand",
-        "brand": "Lotuscrafts",
-        "price": "54,90 €",
-        "url": "https://www.lotuscrafts.eu"
-      }
-    ],
-    "chapters": [
-      {
-        "time": 0,
-        "label": "4-7-8 Atemübung im Liegen"
-      },
-      {
-        "time": 240,
-        "label": "Schmetterling & sanfte Vorbeuge"
-      },
-      {
-        "time": 600,
-        "label": "Taube links & rechts"
-      },
-      {
-        "time": 960,
-        "label": "Beine an der Wand & Ruhe"
-      }
-    ]
+    "looks": []
   },
   {
-    "id": "seed-pilates-full",
-    "title": "Long & Lean Full-Body Pilates",
-    "subtitle": "20 Minuten Fokus auf Beine, Gesäß und straffe Schulterlinie",
-    "description": "Saubere Ausführung, kontrolliertes Tempo und spürbares Brennen: Diese Pilates-Einheit formt den gesamten Körper ganz ohne Geräte.",
-    "duration": 20,
-    "focus": "Pilates",
-    "level": "Mittel",
-    "isFree": false,
-    "coverImage": "images/anna-social.jpg",
+    "id": "yt-IrUg5rgMOeU",
+    "youtubeId": "IrUg5rgMOeU",
+    "title": "25 Min Basic Yoga | Stretch and Tone",
+    "subtitle": "Die perfekte Balance aus sanfter Kräftigung & tiefer Dehnung",
+    "description": "Ein harmonischer Ganzkörper-Flow, der deine Muskulatur sanft formt und gleichzeitig Verspannungen löst.",
+    "duration": 25,
+    "durationText": "26:33",
+    "category": "Stretch & Rest",
+    "level": "Alle Level",
+    "equipment": "Nur Matte",
+    "isFree": true,
+    "coverImage": "images/collect-05.jpg",
+    "coverPos": "center 20%",
+    "spotifyId": "1iqM3jO74uN6kIf225Pudr",
+    "spotifyUrl": "https://open.spotify.com/playlist/1iqM3jO74uN6kIf225Pudr",
+    "spotifyLabel": "April Flow · Anna-Maria Posch",
+    "instructor": "Anna Posch",
+    "looks": []
+  },
+  {
+    "id": "yt-Zkow_F808Hc",
+    "youtubeId": "Zkow_F808Hc",
+    "title": "25 Min Basic Yoga | Slow Emotion Flow",
+    "subtitle": "Langsam, bewusst & tiefgehend — Bewegung im Rhythmus deines Atems",
+    "description": "Ein entschleunigter Flow für Tage, an denen du bei dir ankommen und Emotionen über bewusste Bewegung fließen lassen willst.",
+    "duration": 25,
+    "durationText": "24:17",
+    "category": "Stretch & Rest",
+    "level": "Alle Level",
+    "equipment": "Nur Matte",
+    "isFree": true,
+    "coverImage": "images/collect-09.jpg",
+    "coverPos": "center 22%",
+    "spotifyId": "6QIwyojP7xXR3Eqvfvn7Uz",
+    "spotifyUrl": "https://open.spotify.com/playlist/6QIwyojP7xXR3Eqvfvn7Uz",
+    "spotifyLabel": "Yin Yoga · Anna-Maria Posch",
+    "instructor": "Anna Posch",
+    "looks": []
+  },
+  {
+    "id": "yt-QpbkAf2WzwQ",
+    "youtubeId": "QpbkAf2WzwQ",
+    "title": "25 Min Basic Yoga | Morning Flow",
+    "subtitle": "Sanft aufwachen, durchatmen & mit Klarheit in den Tag starten",
+    "description": "Annas klassische Morgen-Routine für mehr Leichtigkeit, offene Schultern und positive Energie vor dem ersten Kaffee.",
+    "duration": 25,
+    "durationText": "25:48",
+    "category": "Basic & Morning",
+    "level": "Anfänger",
+    "equipment": "Nur Matte",
+    "isFree": true,
+    "coverImage": "images/collect-04.jpg",
     "coverPos": "center 18%",
-    "videoUrl": "",
-    "spotifyUrl": "https://open.spotify.com/user/1121768677?si=BOuJuSaISGiVCGqzKA0l_g",
-    "spotifyLabel": "Poschstyle Studio · Chic Groove",
+    "spotifyId": "1iqM3jO74uN6kIf225Pudr",
+    "spotifyUrl": "https://open.spotify.com/playlist/1iqM3jO74uN6kIf225Pudr",
+    "spotifyLabel": "April Flow · Anna-Maria Posch",
     "instructor": "Anna Posch",
-    "createdAt": "2026-12-10",
-    "looks": [
-      {
-        "name": "Open-Back Studio Top — Black",
-        "brand": "Varley",
-        "price": "65 €",
-        "url": "https://eu.varley.com"
-      },
-      {
-        "name": "Always High-Rise Legging — Espresso",
-        "brand": "Varley",
-        "price": "98 €",
-        "url": "https://eu.varley.com"
-      }
-    ],
-    "chapters": [
-      {
-        "time": 0,
-        "label": "Standing Roll-Down & Mobilisation"
-      },
-      {
-        "time": 270,
-        "label": "Plank-to-Pike & Arm-Sculpt"
-      },
-      {
-        "time": 630,
-        "label": "Glute Bridge & Pulsing Series"
-      },
-      {
-        "time": 960,
-        "label": "Mermaid Stretch & Finish"
-      }
-    ]
+    "looks": []
   },
   {
-    "id": "seed-express-hiit",
-    "title": "10-Minuten Express Yoga-HIIT",
-    "subtitle": "Kurz, knackig, effektiv — wenn wirklich nur 10 Minuten Zeit sind",
-    "description": "Keine Ausreden an vollen Tagen: In 10 Minuten bringst du deinen Kreislauf auf Touren, aktivierst deinen Core und gehst mit neuer Klarheit weiter.",
-    "duration": 10,
-    "focus": "Yoga-HIIT",
+    "id": "yt-07Sz1HDiqb4",
+    "youtubeId": "07Sz1HDiqb4",
+    "title": "15 Min Power Yoga | Quick Abs & Butt",
+    "subtitle": "Kurzes, effektives Sculpting für Core & Glutes",
+    "description": "15 Minuten gezieltes Power-Sculpting für Bauch und Po — ideal für volle Tage, an denen du trotzdem auf die Matte willst.",
+    "duration": 15,
+    "durationText": "14:13",
+    "category": "HIIT & Core",
     "level": "Mittel",
-    "isFree": false,
-    "coverImage": "images/anna-editorial-6.jpg",
-    "coverPos": "center 15%",
-    "videoUrl": "",
-    "spotifyUrl": "https://open.spotify.com/user/1121768677?si=BOuJuSaISGiVCGqzKA0l_g",
-    "spotifyLabel": "10-Min Express Power Beats",
+    "equipment": "Nur Matte",
+    "isFree": true,
+    "coverImage": "images/collect-08.jpg",
+    "coverPos": "center 20%",
+    "spotifyId": "3Kb0uS9rodfxSUtbA0g5bH",
+    "spotifyUrl": "https://open.spotify.com/playlist/3Kb0uS9rodfxSUtbA0g5bH",
+    "spotifyLabel": "We Move · Anna-Maria Posch",
     "instructor": "Anna Posch",
-    "createdAt": "2026-12-08",
-    "looks": [
-      {
-        "name": "Ribbed Cropped Longsleeve — Warm Sand",
-        "brand": "Alo Yoga",
-        "price": "78 €",
-        "url": "https://www.aloyoga.com"
-      },
-      {
-        "name": "Relaxed Studio Pant — Crisp White",
-        "brand": "Alo Yoga",
-        "price": "115 €",
-        "url": "https://www.aloyoga.com"
-      }
-    ],
-    "chapters": [
-      {
-        "time": 0,
-        "label": "Quick Mobility & Atem"
-      },
-      {
-        "time": 140,
-        "label": "3 Power-Sonnengrüße"
-      },
-      {
-        "time": 360,
-        "label": "Core-Plank & Squat-Flow"
-      },
-      {
-        "time": 500,
-        "label": "Cool-down & Fokus"
-      }
-    ]
+    "looks": []
+  },
+  {
+    "id": "yt-215GtR91FIk",
+    "youtubeId": "215GtR91FIk",
+    "title": "25 Min Dynamic Yoga | Feel Free",
+    "subtitle": "Kreativer, fließender Vinyasa-Flow für pure Bewegungsfreiheit",
+    "description": "Lass den Kopf los und folge dem Flow: eine freie, inspirierende Sequenz, die Kraft, Flexibilität und Leichtigkeit vereint.",
+    "duration": 25,
+    "durationText": "25:16",
+    "category": "Basic & Morning",
+    "level": "Alle Level",
+    "equipment": "Nur Matte",
+    "isFree": true,
+    "coverImage": "images/collect-02.jpg",
+    "coverPos": "center 22%",
+    "spotifyId": "1GctdjPscTcT3v5f6yYMPe",
+    "spotifyUrl": "https://open.spotify.com/playlist/1GctdjPscTcT3v5f6yYMPe",
+    "spotifyLabel": "Flow Now 23 · Anna-Maria Posch",
+    "instructor": "Anna Posch",
+    "looks": []
   }
 ]

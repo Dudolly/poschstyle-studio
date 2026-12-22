@@ -1,493 +1,494 @@
 <!DOCTYPE html>
-<html lang="de-AT">
+<html lang="de">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Poschstyle Studio — Anna Posch · Wien</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>The Poschstyle Studio — Anna Posch</title>
+  <meta name="description" content="The Poschstyle Studio by Anna Posch: Yoga, Power Sculpting, kuratierte Spotify-Playlists & der Podcast ECHT POSCH." />
+  <meta name="theme-color" content="#FAF8F5" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="topbar">
-    <div class="container topbar-inner">
-      <a href="#entdecken" class="brand" data-tab-link="entdecken">
-        <span class="brand-mark" aria-hidden="true">P</span>
-        <span>
-          <span class="brand-name">THE POSCHSTYLE STUDIO</span>
-          <span class="brand-sub">Anna Posch · Wien</span>
-        </span>
+  <!-- TOP NAVIGATION -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#studio" class="brand" data-tab-link="studio" aria-label="The Poschstyle Studio Startseite">
+        <span class="brand-title">THE POSCHSTYLE</span>
+        <span class="brand-sub">STUDIO BY ANNA POSCH</span>
       </a>
 
-      <nav class="nav-tabs" aria-label="Hauptnavigation">
-        <button class="nav-btn active" data-tab="entdecken">Entdecken</button>
-        <button class="nav-btn" data-tab="programme">Programme</button>
-        <button class="nav-btn" data-tab="about">Über Anna</button>
-        <button class="nav-btn" data-tab="abo">Abo</button>
-        <button class="nav-btn" data-tab="creator">Creator-Upload</button>
+      <nav class="desktop-nav" aria-label="Hauptnavigation">
+        <button class="nav-btn active" data-tab="studio" type="button">Studio</button>
+        <button class="nav-btn" data-tab="podcast" type="button">Echt Posch</button>
+        <button class="nav-btn" data-tab="playlists" type="button">Playlists</button>
+        <button class="nav-btn" data-tab="about" type="button">Über Anna</button>
+        <button class="nav-btn" data-tab="creator" type="button">Studio+</button>
       </nav>
 
-      <div class="topbar-actions">
-        <button id="subToggleBtn" class="sub-pill" type="button" title="Zwischen kostenloser Ansicht und aktivem Abo wechseln">
-          <span class="sub-dot"></span>
-          <span id="subToggleLabel">Ansicht: Free</span>
-        </button>
+      <div class="header-actions">
+        <button class="btn btn-sm btn-primary" data-tab="creator" type="button" id="headerMemberBtn">7 Tage testen</button>
       </div>
     </div>
   </header>
 
   <main class="main-content">
-    <!-- TAB 1: ENTDECKEN -->
-    <section id="tab-entdecken" class="tab-panel active">
-      <div class="container">
-        <div class="hero-banner">
-          <img class="hero-bg" src="images/anna-01.jpg" alt="Anna Posch im The Poschstyle Studio" />
-          <div class="hero-scrim"></div>
-          <div class="hero-overlay-content">
-            <span class="hero-kicker">WILLKOMMEN IM POSCHSTYLE STUDIO · WIEN</span>
-            <h1>Dynamisches Vinyasa, Pilates &amp; Style — direkt in deinem Wohnzimmer.</h1>
-            <p>
-              Sportlich, einladend und authentisch mit Anna Posch. Trainiere nach deinem Zeitplan — inklusive passender Spotify-Playlist und „Shop the Look“ unter jeder Session.
+    <!-- ==================== TAB 1: STUDIO ==================== -->
+    <section id="tab-studio" class="tab-panel active">
+      <!-- Editorial Split Hero (TF Studio × MWH inspired) -->
+      <div class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow">YOGA · SCULPT · MINDFULNESS</span>
+            <h1>Move with <em>intention.</em><br />Feel like yourself.</h1>
+            <p class="hero-lead">
+              Dein minimalistisches Online-Studio mit Anna Posch. Fließendes Power Yoga, präzises Sculpting,
+              kuratierte Spotify-Playlists und ehrliche Gespräche im Podcast <strong>ECHT POSCH</strong> — überall, wo deine Matte liegt.
             </p>
             <div class="hero-cta">
-              <button class="btn btn-light" id="heroPlayBtn" type="button">Jetzt ersten Flow starten</button>
-              <button class="btn btn-glass" id="heroAboutBtn" type="button">Über Anna</button>
+              <button class="btn btn-primary" id="heroStartFlowBtn" type="button">Heutigen Flow starten</button>
+              <button class="btn btn-outline" data-tab="podcast" type="button">ECHT POSCH hören</button>
             </div>
-            <div class="hero-stats">
-              <span><strong id="heroCount">6</strong> Kuratierte Sessions</span>
-              <span class="dot">·</span>
-              <span>3 Geführte Programme</span>
-              <span class="dot">·</span>
-              <span>Motto: „Keine Ausreden!“</span>
+            <div class="hero-metrics">
+              <div><strong>16+</strong><span>On-Demand Flows</span></div>
+              <div><strong>5</strong><span>Spotify Playlists</span></div>
+              <div><strong>20+</strong><span>Podcast Folgen</span></div>
+            </div>
+          </div>
+
+          <div class="hero-media">
+            <div class="hero-photo-main">
+              <img src="images/collect-01.jpg" alt="Anna Posch — The Poschstyle Studio" loading="eager" />
+            </div>
+            <div class="hero-photo-inset">
+              <img src="images/collect-03.jpg" alt="Anna Posch Morning Flow" loading="eager" />
             </div>
           </div>
         </div>
-
-        <section class="filters-bar" aria-label="Videos filtern">
-          <div class="search-wrap">
-            <input id="searchInput" type="search" placeholder="Suche nach Vinyasa, Pilates, Yoga-HIIT, Outfit oder Marke …" />
-          </div>
-          <div class="filter-group">
-            <label for="durationFilter">Dauer</label>
-            <select id="durationFilter">
-              <option value="all">Alle Längen</option>
-              <option value="10">10 Min</option>
-              <option value="20">20 Min</option>
-              <option value="45">45 Min</option>
-            </select>
-          </div>
-          <div class="filter-group">
-            <label for="focusFilter">Kategorie</label>
-            <select id="focusFilter">
-              <option value="all">Alle Kategorien</option>
-              <option value="Vinyasa Flow">Vinyasa Flow</option>
-              <option value="Pilates">Pilates</option>
-              <option value="Yoga-HIIT">Yoga-HIIT</option>
-              <option value="Entspannung">Entspannung</option>
-            </select>
-          </div>
-          <div class="filter-group">
-            <label for="levelFilter">Level</label>
-            <select id="levelFilter">
-              <option value="all">Alle Level</option>
-              <option value="Anfänger">Anfänger</option>
-              <option value="Mittel">Mittel</option>
-              <option value="Fortgeschritten">Fortgeschritten</option>
-            </select>
-          </div>
-          <button id="resetFiltersBtn" class="btn btn-ghost" type="button">Zurücksetzen</button>
-        </section>
-
-        <div class="section-head">
-          <div>
-            <span class="eyebrow">ON-DEMAND BIBLIOTHEK</span>
-            <h2>Deine Sessions auf der Matte</h2>
-          </div>
-          <span id="resultsCount" class="count-pill">6 Sessions</span>
-        </div>
-
-        <div id="videoGrid" class="video-grid"></div>
-        <div id="emptyState" class="empty-state hidden">
-          <p>Keine Session passt genau zu diesen Filtern.</p>
-          <button class="btn btn-outline" id="emptyResetBtn" type="button">Alle Sessions anzeigen</button>
-        </div>
-
-        <!-- Home Editorial Teaser for Über Anna -->
-        <section class="about-teaser">
-          <div class="about-teaser-media">
-            <img src="images/anna-portrait.jpg" alt="Anna Posch Portrait" />
-          </div>
-          <div class="about-teaser-copy">
-            <span class="eyebrow">DEINE STUDIO-HOST · WIEN</span>
-            <h2>Hi, ich bin Anna Posch.</h2>
-            <p>
-              Über 10 Jahre Entwicklung von <strong>poschstyle.com</strong> zu einer modernen Plattform für Körperbewusstsein, dynamisches Vinyasa Yoga, Pilates und zeitlosen Lifestyle. Mein Stil: kraftvoll, motivierend und immer mit einer Portion Wiener Schmäh.
-            </p>
-            <blockquote>
-              „Sich eine Auszeit zu nehmen sollte kein Trend sein, sondern etwas, das man sich gönnt, um Körper und Geist wiederzubeleben.“
-            </blockquote>
-            <div class="teaser-actions">
-              <button class="btn btn-primary" id="teaserAboutBtn" type="button">Mehr über Anna erfahren</button>
-              <a class="btn btn-outline" href="https://open.spotify.com/user/1121768677?si=BOuJuSaISGiVCGqzKA0l_g" target="_blank" rel="noopener noreferrer">♫ Spotify-Playlists</a>
-            </div>
-          </div>
-        </section>
       </div>
-    </section>
 
-    <!-- TAB 2: PROGRAMME -->
-    <section id="tab-programme" class="tab-panel">
-      <div class="container">
-        <div class="page-intro">
-          <span class="eyebrow">KEINE AUSREDEN · ROUTINEN</span>
-          <h1>Programme, die dich wirklich dranbleiben lassen.</h1>
-          <p>Hake absolvierte Einheiten direkt ab — dein persönlicher Fortschritt wird lokal in deinem Browser gespeichert.</p>
-        </div>
-        <div id="programsList" class="programs-grid"></div>
-      </div>
-    </section>
-
-    <!-- TAB 3: ÜBER ANNA -->
-    <section id="tab-about" class="tab-panel">
-      <div class="container">
-        <div class="about-hero">
-          <div class="about-hero-copy">
-            <span class="eyebrow">ÜBER ANNA POSCH · WIEN</span>
-            <h1>Zwischen dynamischer Bewegung, Achtsamkeit und modernem Stil.</h1>
-            <p class="lead">
-              Seit über 10 Jahren inspiriert Anna Posch aus Wien ihre Community — vom bekannten Fashion- &amp; Beauty-Blog <strong>poschstyle.com</strong> bis hin zu einer der führenden Stimmen für Körperbewusstsein, Vinyasa Yoga, Pilates und modernen Lifestyle im deutschsprachigen Raum.
-            </p>
-            <div class="motto-pill">Motto: „Keine Ausreden!“ · Dynamisch, authentisch &amp; mit Wiener Schmäh</div>
-            <div class="social-links-row">
-              <a class="social-btn" href="https://www.instagram.com/poschstyle/" target="_blank" rel="noopener noreferrer">Instagram @poschstyle ↗</a>
-              <a class="social-btn" href="https://poschstyle.com/" target="_blank" rel="noopener noreferrer">poschstyle.com ↗</a>
-              <a class="social-btn" href="https://open.spotify.com/user/1121768677?si=BOuJuSaISGiVCGqzKA0l_g" target="_blank" rel="noopener noreferrer">Spotify-Playlists ↗</a>
-              <a class="social-btn" href="https://www.youtube.com/@poschstyle4549" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
-              <a class="social-btn" href="mailto:info@poschstyle.com">info@poschstyle.com</a>
-            </div>
-          </div>
-          <div class="about-hero-photo">
-            <img src="images/hero-studio.jpg" alt="Anna Posch Editorial Studio Portrait" />
-          </div>
-        </div>
-
-        <blockquote class="editorial-quote">
-          „Sich eine Auszeit zu nehmen sollte kein Trend sein, sondern etwas, das man sich gönnt, um Körper und Geist wiederzubeleben.“
-          <cite>— Anna Posch</cite>
-        </blockquote>
-
-        <div class="about-grid-2">
-          <div class="elevated-card">
-            <span class="eyebrow">IHR WEG &amp; AUSBILDUNG</span>
-            <h2>Vom ersten Atemzug bis zum eigenen Studio</h2>
-            <ol class="timeline">
-              <li>
-                <span class="tl-year">Beginn</span>
-                <div>
-                  <strong>Yoga entdeckt in Kerala, Indien</strong>
-                  <p>Während einer Ayurveda-Kur in Kerala fand Anna ihren tiefen Zugang zu Yoga, Atmung und bewusster Körperarbeit.</p>
-                </div>
-              </li>
-              <li>
-                <span class="tl-year">2019</span>
-                <div>
-                  <strong>200h Yoga Teacher Training in Thailand</strong>
-                  <p>Ausbildung bei den international renommierten Lehrern <em>Briohny Smyth</em> &amp; <em>Dice Iida-Klein</em> — Fundament für ihren sportlich-fließenden Vinyasa-Stil.</p>
-                </div>
-              </li>
-              <li>
-                <span class="tl-year">2021</span>
-                <div>
-                  <strong>300h Advanced Training bei Dylan Werner</strong>
-                  <p>Vertiefung in Anatomie, Kraftaufbau und dynamischer Sequenzierung bei Vinyasa-Pionier <em>Dylan Werner</em>.</p>
-                </div>
-              </li>
-              <li>
-                <span class="tl-year">Heute</span>
-                <div>
-                  <strong>Wiener Studios, Retreats &amp; The Poschstyle Studio</strong>
-                  <p>Unterricht in bekannten Wiener Studios, exklusive Yoga-Retreats (u. a. Hotel Post Bezau &amp; Burgenland) sowie On-Demand-Flows für zu Hause.</p>
-                </div>
-              </li>
-            </ol>
-          </div>
-
-          <div class="elevated-card">
-            <span class="eyebrow">WAS ANNA ANBIETET</span>
-            <h2>Bewegung, die in dein Leben passt</h2>
-            <div class="offerings-grid">
-              <div class="offering-item">
-                <span class="offer-num">01</span>
-                <h3>Yoga Teacher</h3>
-                <p>Kraftvolles Vinyasa Flow &amp; schweißtreibendes Yoga-HIIT für Energie, Mobilität und Fokus.</p>
-              </div>
-              <div class="offering-item">
-                <span class="offer-num">02</span>
-                <h3>Pilates Instructor</h3>
-                <p>Präzises Mattentraining für tiefe Rumpfmuskulatur, Stabilität und eine elegante Haltung.</p>
-              </div>
-              <div class="offering-item">
-                <span class="offer-num">03</span>
-                <h3>Personal Trainer</h3>
-                <p>Individuelle Sessions mit klarem Ziel — sportlich, fordernd und genau auf dich abgestimmt.</p>
-              </div>
-              <div class="offering-item">
-                <span class="offer-num">04</span>
-                <h3>Retreats &amp; Events</h3>
-                <p>Auszeiten an besonderen Orten wie dem Hotel Post Bezau oder im Burgenland — für Körper &amp; Geist.</p>
-              </div>
-              <div class="offering-item full-span">
-                <span class="offer-num">05</span>
-                <h3>Lifestyle &amp; Fashion Content Creator</h3>
-                <p>Ästhetische Activewear, kuratierte „Shop the Look“-Edits und moderne Inspiration rund um Wellness &amp; Stil.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <section class="gallery-section">
+      <!-- Weekly Schedule (MWH inspired) -->
+      <section class="section section-warm">
+        <div class="container">
           <div class="section-head">
             <div>
-              <span class="eyebrow">EINBLICKE</span>
-              <h2>Editorial &amp; Studio Galerie</h2>
+              <span class="eyebrow">WEEKLY SCHEDULE</span>
+              <h2>Dein Wochenplan</h2>
+            </div>
+            <p class="section-sub">Kuratierte Routine für Balance, Kraft &amp; Konstanz — tippe auf einen Tag, um direkt zu starten.</p>
+          </div>
+          <div id="weeklyScheduleGrid" class="schedule-strip" role="list"></div>
+        </div>
+      </section>
+
+      <!-- On-Demand Workouts Library -->
+      <section class="section" id="librarySection">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">ON-DEMAND BIBLIOTHEK</span>
+              <h2>Workouts &amp; Flows</h2>
+            </div>
+            <div class="library-meta">
+              <span id="workoutCountLabel" class="muted">16 Sessions</span>
+              <a href="https://youtube.com/@poschstylebyannaposch" target="_blank" rel="noopener" class="text-link">YouTube Kanal &rarr;</a>
             </div>
           </div>
-          <div class="photo-gallery">
-            <figure class="gal-item wide"><img src="images/anna-01.jpg" alt="Anna Posch Yoga Studio" /></figure>
-            <figure class="gal-item"><img src="images/anna-editorial-6.jpg" alt="Anna Posch Studio Look" /></figure>
-            <figure class="gal-item"><img src="images/anna-social.jpg" alt="Anna Posch Editorial" /></figure>
-            <figure class="gal-item"><img src="images/anna-photo-4.jpg" alt="Anna Posch Lifestyle Wien" /></figure>
-            <figure class="gal-item"><img src="images/anna-ebook.jpg" alt="Anna Posch Studio Light" /></figure>
-            <figure class="gal-item"><img src="images/anna-photo-1.jpg" alt="Yoga Inspiration &amp; Lektüre" /></figure>
+
+          <div class="filter-bar">
+            <div class="filter-pills" id="categoryFilters" role="tablist" aria-label="Kategorie filtern">
+              <button class="pill active" data-cat="all" type="button">Alle</button>
+              <button class="pill" data-cat="Power & Sculpt" type="button">Power &amp; Sculpt</button>
+              <button class="pill" data-cat="Basic & Morning" type="button">Basic &amp; Morning</button>
+              <button class="pill" data-cat="HIIT & Core" type="button">HIIT &amp; Core</button>
+              <button class="pill" data-cat="Stretch & Rest" type="button">Stretch &amp; Rest</button>
+            </div>
+            <div class="duration-filters" id="durationFilters" aria-label="Dauer filtern">
+              <button class="pill pill-subtle active" data-dur="all" type="button">Jede Dauer</button>
+              <button class="pill pill-subtle" data-dur="short" type="button">&le; 15 Min</button>
+              <button class="pill pill-subtle" data-dur="medium" type="button">20–25 Min</button>
+              <button class="pill pill-subtle" data-dur="long" type="button">30+ Min</button>
+            </div>
           </div>
-        </section>
+
+          <div id="workoutGrid" class="workout-grid"></div>
+        </div>
+      </section>
+
+      <!-- Signature Programs -->
+      <section class="section section-warm">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">CURATED SERIES</span>
+              <h2>Signature Programs</h2>
+            </div>
+            <p class="section-sub">Strukturierte Serien für klare Ziele — von morgendlicher Routine bis gezieltem Sculpting.</p>
+          </div>
+          <div id="programsGrid" class="programs-grid"></div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== TAB 2: PODCAST ECHT POSCH ==================== -->
+    <section id="tab-podcast" class="tab-panel">
+      <div class="container section">
+        <div class="podcast-hero">
+          <div class="podcast-cover-wrap">
+            <img id="podcastCover" src="images/echt-posch-cover.jpg" alt="ECHT POSCH Podcast Cover" />
+          </div>
+          <div class="podcast-intro">
+            <span class="eyebrow">PODCAST · LIFESTYLE &amp; MENTAL HEALTH</span>
+            <h1 id="podcastTitle">ECHT POSCH</h1>
+            <p id="podcastDesc" class="hero-lead"></p>
+            <div class="podcast-links">
+              <a id="podcastSpotifyBtn" href="https://open.spotify.com/show/033sCqPQC5ZAsTlnkNK3Ij" target="_blank" rel="noopener" class="btn btn-primary">Auf Spotify hören</a>
+              <a id="podcastAppleBtn" href="https://podcasts.apple.com/podcast/id1896879891" target="_blank" rel="noopener" class="btn btn-outline">Apple Podcasts</a>
+              <a id="podcastRssBtn" href="https://echtposchbyannaposch.podigee.io/feed/mp3" target="_blank" rel="noopener" class="btn btn-ghost">RSS Feed</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Embedded Spotify Show Player -->
+        <div class="embed-block">
+          <div class="embed-head">
+            <span class="eyebrow">DIREKT ABSPIELEN</span>
+            <h3>Spotify Show Player</h3>
+          </div>
+          <iframe
+            id="podcastSpotifyEmbed"
+            class="spotify-iframe"
+            src="https://open.spotify.com/embed/show/033sCqPQC5ZAsTlnkNK3Ij?utm_source=generator&theme=0"
+            height="232"
+            frameborder="0"
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+            loading="lazy"
+            title="ECHT POSCH auf Spotify"
+          ></iframe>
+        </div>
+
+        <!-- Native Audio Player Bar + Episode List -->
+        <div class="episodes-section">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">AKTUELLE FOLGEN</span>
+              <h2>Episoden direkt in der App hören</h2>
+            </div>
+          </div>
+
+          <div id="nativeAudioBar" class="audio-player-bar hidden">
+            <div class="audio-bar-meta">
+              <span class="eyebrow">LÄUFT GERADE</span>
+              <strong id="audioNowTitle">—</strong>
+            </div>
+            <audio id="nativeAudioEl" controls preload="none"></audio>
+          </div>
+
+          <div id="episodeList" class="episode-list"></div>
+        </div>
       </div>
     </section>
 
-    <!-- TAB 4: ABO -->
-    <section id="tab-abo" class="tab-panel">
-      <div class="container">
-        <div class="page-intro center">
-          <span class="eyebrow">THE POSCHSTYLE MEMBERSHIP</span>
-          <h1>Dein Boutique-Studio mit Anna Posch — überall dabei.</h1>
-          <p>Starte mit einer unverbindlichen 7-Tage-Gratis-Testphase. Jederzeit mit einem Klick kündbar.</p>
-        </div>
-
-        <div id="aboStatusBanner" class="status-banner hidden">
+    <!-- ==================== TAB 3: SPOTIFY PLAYLISTS ==================== -->
+    <section id="tab-playlists" class="tab-panel">
+      <div class="container section">
+        <div class="section-head">
           <div>
-            <strong>Deine 7-Tage-Testphase ist aktiv.</strong>
-            <span>Du hast vollen Zugriff auf alle Vinyasa-, Pilates-, Yoga-HIIT- und Entspannungs-Sessions.</span>
+            <span class="eyebrow">STUDIO SOUNDTRACK · SPOTIFY</span>
+            <h1>Playlists von Anna-Maria Posch</h1>
+            <p class="section-sub">Von tiefem Yin-Ambient bis zu treibendem Melodic House für dein Power Sculpting — tippe auf eine Playlist zum Anhören.</p>
           </div>
-          <button id="cancelTrialBtn" class="btn btn-outline" type="button">Zurück zur Free-Ansicht</button>
+          <a href="https://open.spotify.com/user/1121768677" target="_blank" rel="noopener" class="btn btn-outline">Spotify Profil öffnen</a>
         </div>
 
-        <div class="pricing-grid">
-          <article class="price-card">
-            <span class="eyebrow">FLEXIBEL</span>
-            <h3>Monatsabo</h3>
-            <div class="price-line">
-              <span class="price-amount">14,90 €</span>
-              <span class="price-period">/ Monat</span>
+        <div class="playlists-layout">
+          <div id="playlistCards" class="playlist-cards"></div>
+          <div class="playlist-player-panel">
+            <div class="embed-head">
+              <span class="eyebrow" id="activePlaylistMood">VINYASA &amp; MORNING FLOW</span>
+              <h3 id="activePlaylistTitle">April Flow</h3>
             </div>
-            <p class="muted">Ideal zum Starten — monatlich kündbar.</p>
-            <ul class="check-list">
-              <li>Alle Vinyasa-, Pilates- &amp; Yoga-HIIT-Sessions</li>
-              <li>Alle mehrtägigen Studio-Programme</li>
-              <li>Kuratierte Spotify-Playlists &amp; Shop the Look</li>
-              <li>7 Tage gratis testen</li>
-            </ul>
-            <button class="btn btn-outline full activate-abo-btn" data-plan="Monatsabo" type="button">7 Tage gratis starten</button>
-          </article>
-
-          <article class="price-card featured">
-            <span class="badge-accent">2 MONATE GRATIS</span>
-            <span class="eyebrow">AM BELIEBTESTEN</span>
-            <h3>Jahresabo</h3>
-            <div class="price-line">
-              <span class="price-amount">119 €</span>
-              <span class="price-period">/ Jahr</span>
+            <iframe
+              id="spotifyPlaylistEmbed"
+              class="spotify-iframe tall"
+              src="https://open.spotify.com/embed/playlist/1iqM3jO74uN6kIf225Pudr?utm_source=generator&theme=0"
+              height="420"
+              frameborder="0"
+              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+              loading="lazy"
+              title="Spotify Playlist Player"
+            ></iframe>
+            <div class="player-panel-foot">
+              <a id="activePlaylistLink" href="https://open.spotify.com/playlist/1iqM3jO74uN6kIf225Pudr" target="_blank" rel="noopener" class="text-link">In der Spotify App öffnen &rarr;</a>
             </div>
-            <p class="muted">Umgerechnet nur 9,92 € pro Monat — volle Routine das ganze Jahr.</p>
-            <ul class="check-list">
-              <li>Unbegrenzter Zugriff auf die gesamte Bibliothek</li>
-              <li>Alle Programme &amp; wöchentliche Neuheiten</li>
-              <li>Exklusive „Shop the Look“-Style-Edits</li>
-              <li>7 Tage gratis testen, jederzeit kündbar</li>
-            </ul>
-            <button class="btn btn-primary full activate-abo-btn" data-plan="Jahresabo" type="button">7-Tage-Testphase aktivieren</button>
-          </article>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- TAB 5: CREATOR-UPLOAD -->
-    <section id="tab-creator" class="tab-panel">
-      <div class="container">
-        <div class="page-intro">
-          <span class="eyebrow">CREATOR STUDIO · ANNA POSCH</span>
-          <h1>Neue Session veröffentlichen</h1>
-          <p>Lade ein neues Video direkt von deinem Computer hoch oder füge eine Video-URL ein — inklusive Spotify-Playlist und „Shop the Look“.</p>
+    <!-- ==================== TAB 4: ÜBER ANNA ==================== -->
+    <section id="tab-about" class="tab-panel">
+      <div class="container section">
+        <div class="about-hero">
+          <div class="about-portrait">
+            <img src="images/collect-07.jpg" alt="Anna Posch Portrait" />
+          </div>
+          <div class="about-copy">
+            <span class="eyebrow">FOUNDER · YOGA &amp; MOVEMENT</span>
+            <h1>Hi, ich bin Anna.</h1>
+            <p class="hero-lead">
+              Viele kennen mich als <strong>Poschstyle</strong>. Mit <em>The Poschstyle Studio</em> vereine ich alles, was mir selbst
+              Kraft, Klarheit und Ruhe gibt: kraftvolles Yoga &amp; Sculpting, gute Musik auf der Matte und ehrliche Gespräche über
+              Mental Health und das echte Leben.
+            </p>
+            <p class="body-text">
+              Mein Ziel ist kein Perfektionismus — sondern eine Routine, auf die du dich wirklich freust. Ob 10 Minuten Sonnengruß am Morgen,
+              45 Minuten Power Sculpting mit Gewichten oder ein Spaziergang mit einer neuen Folge <strong>ECHT POSCH</strong> im Ohr.
+            </p>
+            <div class="social-grid">
+              <a href="https://www.instagram.com/poschstyle/" target="_blank" rel="noopener" class="social-pill">Instagram @poschstyle</a>
+              <a href="https://youtube.com/@poschstylebyannaposch" target="_blank" rel="noopener" class="social-pill">YouTube Studio</a>
+              <a href="https://open.spotify.com/user/1121768677" target="_blank" rel="noopener" class="social-pill">Spotify Playlists</a>
+              <a href="https://open.spotify.com/show/033sCqPQC5ZAsTlnkNK3Ij" target="_blank" rel="noopener" class="social-pill">Podcast ECHT POSCH</a>
+              <a href="https://poschstyle.com/" target="_blank" rel="noopener" class="social-pill">poschstyle.com</a>
+            </div>
+          </div>
         </div>
 
-        <div class="creator-layout">
-          <form id="uploadForm" class="elevated-card form-card">
-            <div class="form-row">
-              <label for="fTitle">Titel der Session *</label>
-              <input id="fTitle" type="text" required placeholder="z. B. Sunday Sculpt Pilates" />
-            </div>
+        <!-- Offerings -->
+        <div class="offerings-grid">
+          <article class="offering-card">
+            <span class="eyebrow">01 · ONLINE STUDIO</span>
+            <h3>On-Demand Flows</h3>
+            <p>Über 16 sofort spielbare Yoga-, Sculpt- und Stretching-Sessions — flexibel für deinen Alltag zu Hause oder auf Reisen.</p>
+          </article>
+          <article class="offering-card">
+            <span class="eyebrow">02 · RETREATS &amp; EVENTS</span>
+            <h3>Live Experiences</h3>
+            <p>Ausgewählte Yoga-Retreats, Community-Events und Workshops in Wien, Mallorca und besonderen Boutique-Locations.</p>
+          </article>
+          <article class="offering-card">
+            <span class="eyebrow">03 · 1:1 COACHING</span>
+            <h3>Personal Practice</h3>
+            <p>Individuelle Sessions abgestimmt auf deine Ziele, Beweglichkeit und deinen Kalender — online oder persönlich.</p>
+          </article>
+        </div>
 
-            <div class="form-row">
-              <label for="fSubtitle">Kurz-Untertitel</label>
-              <input id="fSubtitle" type="text" placeholder="z. B. 20 Minuten Core-Fokus ohne Geräte" />
+        <!-- Editorial Collect Photo Gallery -->
+        <div class="gallery-section">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">EDITORIAL ARCHIVE</span>
+              <h2>Studio &amp; Movement Galerie</h2>
             </div>
+          </div>
+          <div id="editorialGallery" class="editorial-gallery"></div>
+        </div>
+      </div>
+    </section>
 
-            <div class="form-row">
-              <label for="fDesc">Beschreibung</label>
-              <textarea id="fDesc" rows="3" placeholder="Was erwartet die Mitglieder in dieser Session?"></textarea>
+    <!-- ==================== TAB 5: STUDIO+ (CREATOR & ABO) ==================== -->
+    <section id="tab-creator" class="tab-panel">
+      <div class="container section">
+        <!-- Creator Studio Upload -->
+        <div class="creator-card">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">CREATOR STUDIO · FÜR ANNA</span>
+              <h1>Neues Workout hinzufügen</h1>
+              <p class="section-sub">Füge in Sekunden ein neues YouTube-Video per Link oder eine lokale Videodatei hinzu — wird direkt im Browser gespeichert und erscheint sofort im Studio.</p>
             </div>
+          </div>
 
-            <div class="form-grid-3">
-              <div class="form-row">
-                <label for="fDuration">Dauer (Minuten)</label>
-                <select id="fDuration">
-                  <option value="10">10 Min</option>
-                  <option value="20" selected>20 Min</option>
-                  <option value="45">45 Min</option>
+          <form id="creatorForm" class="creator-form">
+            <div class="form-row">
+              <label>
+                <span>Titel der Session *</span>
+                <input type="text" id="upTitle" required placeholder="z. B. 20 Min Evening Sculpt" />
+              </label>
+              <label>
+                <span>Kategorie</span>
+                <select id="upCategory">
+                  <option value="Power & Sculpt">Power &amp; Sculpt</option>
+                  <option value="Basic & Morning">Basic &amp; Morning</option>
+                  <option value="HIIT & Core">HIIT &amp; Core</option>
+                  <option value="Stretch & Rest">Stretch &amp; Rest</option>
                 </select>
-              </div>
-              <div class="form-row">
-                <label for="fFocus">Kategorie</label>
-                <select id="fFocus">
-                  <option value="Vinyasa Flow">Vinyasa Flow</option>
-                  <option value="Pilates">Pilates</option>
-                  <option value="Yoga-HIIT">Yoga-HIIT</option>
-                  <option value="Entspannung">Entspannung</option>
-                </select>
-              </div>
-              <div class="form-row">
-                <label for="fLevel">Level</label>
-                <select id="fLevel">
-                  <option value="Anfänger">Anfänger</option>
-                  <option value="Mittel">Mittel</option>
-                  <option value="Fortgeschritten">Fortgeschritten</option>
-                </select>
-              </div>
+              </label>
             </div>
-
             <div class="form-row">
-              <label>Zugang</label>
-              <div class="radio-row">
-                <label class="radio-pill">
-                  <input type="radio" name="accessType" value="abo" checked />
-                  <span>Nur im Abo</span>
-                </label>
-                <label class="radio-pill">
-                  <input type="radio" name="accessType" value="free" />
-                  <span>Kostenlos (Teaser)</span>
-                </label>
-              </div>
+              <label>
+                <span>Dauer (Minuten)</span>
+                <input type="number" id="upDuration" min="5" max="90" value="20" />
+              </label>
+              <label>
+                <span>YouTube-Link (optional)</span>
+                <input type="url" id="upYoutube" placeholder="https://www.youtube.com/watch?v=..." />
+              </label>
             </div>
-
-            <div class="divider"></div>
-
-            <div class="form-row">
-              <label for="fVideoFile">Lokale Videodatei hochladen (.mp4, .mov, .webm)</label>
-              <input id="fVideoFile" type="file" accept="video/mp4,video/quicktime,video/webm,video/*" />
-              <small class="muted">Wird lokal in <code>~/yoga-studio-app/uploads/</code> gespeichert und sofort abspielbar.</small>
-            </div>
-
-            <div class="form-row">
-              <label for="fVideoUrl">Oder Video-URL (optional)</label>
-              <input id="fVideoUrl" type="url" placeholder="https://…/mein-video.mp4" />
-            </div>
-
-            <div class="form-row">
-              <label for="fSpotifyUrl">Spotify-Playlist-Link (optional)</label>
-              <input id="fSpotifyUrl" type="url" placeholder="https://open.spotify.com/…" value="https://open.spotify.com/user/1121768677?si=BOuJuSaISGiVCGqzKA0l_g" />
-            </div>
-
-            <div class="divider"></div>
-
-            <div class="looks-editor-head">
-              <div>
-                <strong>Shop the Look</strong>
-                <p class="muted small">Outfits, Matte oder Accessoires mit Affiliate- oder Shop-Link.</p>
-              </div>
-              <button type="button" id="addLookRowBtn" class="btn btn-outline btn-sm">+ Artikel hinzufügen</button>
-            </div>
-            <div id="lookRowsContainer" class="look-rows"></div>
-
+            <label>
+              <span>Kurzbeschreibung</span>
+              <textarea id="upDesc" rows="2" placeholder="Worum geht es in dieser Einheit?"></textarea>
+            </label>
+            <label>
+              <span>Oder lokale Videodatei (MP4/MOV, optional)</span>
+              <input type="file" id="upFile" accept="video/*" />
+            </label>
             <div class="form-actions">
-              <button type="submit" id="submitVideoBtn" class="btn btn-primary">Session veröffentlichen</button>
-              <span id="uploadFeedback" class="feedback-msg"></span>
+              <button type="submit" class="btn btn-primary">Session im Studio veröffentlichen</button>
+              <span id="uploadFeedback" class="muted"></span>
             </div>
           </form>
 
-          <aside class="elevated-card manage-card">
-            <h3>Veröffentlichte Sessions</h3>
-            <p class="muted small">Bestehende oder neu hochgeladene Sessions verwalten.</p>
-            <div id="manageVideosList" class="manage-list"></div>
-          </aside>
+          <div id="customUploadsList" class="custom-uploads-list"></div>
+        </div>
+
+        <!-- Boutique Membership Preview -->
+        <div class="membership-section">
+          <div class="section-head center">
+            <span class="eyebrow">THE POSCHSTYLE MEMBERSHIP</span>
+            <h2>Dein Boutique-Studio — überall dabei.</h2>
+            <p class="section-sub">Starte mit einer unverbindlichen 7-Tage-Testphase. Jederzeit mit einem Klick kündbar.</p>
+          </div>
+
+          <div id="aboStatusBanner" class="status-banner hidden">
+            <div>
+              <strong>Deine 7-Tage-Testphase ist aktiv.</strong>
+              <span>Du hast vollen Zugriff auf alle Flows, Programme, Playlists und ECHT POSCH.</span>
+            </div>
+            <button id="cancelTrialBtn" class="btn btn-outline btn-sm" type="button">Beenden</button>
+          </div>
+
+          <div class="pricing-grid">
+            <article class="price-card">
+              <span class="eyebrow">FLEXIBEL</span>
+              <h3>Monatsabo</h3>
+              <div class="price-line">
+                <span class="price-amount">14,90 &euro;</span>
+                <span class="price-period">/ Monat</span>
+              </div>
+              <ul class="check-list">
+                <li>Alle Power Yoga, Sculpt &amp; Stretch Flows</li>
+                <li>Wöchentlicher Trainingsplan &amp; Programme</li>
+                <li>Kuratierte Spotify-Playlists &amp; Podcast</li>
+                <li>7 Tage gratis testen, monatlich kündbar</li>
+              </ul>
+              <button class="btn btn-outline full activate-abo-btn" data-plan="Monatsabo" type="button">7 Tage gratis starten</button>
+            </article>
+
+            <article class="price-card featured">
+              <span class="badge-sand">2 MONATE GRATIS</span>
+              <span class="eyebrow">AM BELIEBTESTEN</span>
+              <h3>Jahresabo</h3>
+              <div class="price-line">
+                <span class="price-amount">119 &euro;</span>
+                <span class="price-period">/ Jahr</span>
+              </div>
+              <ul class="check-list">
+                <li>Unbegrenzter Zugriff auf das gesamte Studio</li>
+                <li>Alle Signature Programs &amp; wöchentliche Neuheiten</li>
+                <li>Exklusive „Shop the Look“-Edits &amp; Retreat-Vorteile</li>
+                <li>Umgerechnet nur 9,92 &euro; / Monat</li>
+              </ul>
+              <button class="btn btn-primary full activate-abo-btn" data-plan="Jahresabo" type="button">Jahresabo 7 Tage testen</button>
+            </article>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- VIDEO PLAYER MODAL -->
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong class="brand-title">THE POSCHSTYLE STUDIO</strong>
+        <p class="muted">Yoga, Sculpting, Spotify Playlists &amp; ECHT POSCH by Anna Posch.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://youtube.com/@poschstylebyannaposch" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://open.spotify.com/user/1121768677" target="_blank" rel="noopener">Spotify</a>
+        <a href="https://open.spotify.com/show/033sCqPQC5ZAsTlnkNK3Ij" target="_blank" rel="noopener">ECHT POSCH</a>
+        <a href="https://www.instagram.com/poschstyle/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE BOTTOM NAVIGATION (iOS Studio App Feel) -->
+  <nav class="mobile-tabbar" aria-label="Mobile Navigation">
+    <button class="mob-btn active" data-tab="studio" type="button">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M12 4v16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      <span>Studio</span>
+    </button>
+    <button class="mob-btn" data-tab="podcast" type="button">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="11" r="3" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M7.5 15.5a6.5 6.5 0 0 1 0-9M16.5 6.5a6.5 6.5 0 0 1 0 9M12 14v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none"/></svg>
+      <span>Podcast</span>
+    </button>
+    <button class="mob-btn" data-tab="playlists" type="button">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l11-2v12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="6.5" cy="18" r="2.5" stroke="currentColor" stroke-width="1.5" fill="none"/><circle cx="17.5" cy="16" r="2.5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+      <span>Playlists</span>
+    </button>
+    <button class="mob-btn" data-tab="about" type="button">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M5.5 20c1.2-3.5 3.6-5 6.5-5s5.3 1.5 6.5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none"/></svg>
+      <span>Anna</span>
+    </button>
+    <button class="mob-btn" data-tab="creator" type="button">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M12 8.5v7M8.5 12h7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      <span>Studio+</span>
+    </button>
+  </nav>
+
+  <!-- WORKOUT PLAYER MODAL -->
   <div id="playerModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="modal-backdrop" id="modalBackdrop"></div>
     <div class="modal-sheet">
-      <button id="closeModalBtn" class="modal-close" type="button" aria-label="Schließen">✕</button>
+      <div class="modal-top">
+        <div>
+          <span id="modalMeta" class="eyebrow">POWER &amp; SCULPT · 45 MIN</span>
+          <h2 id="modalTitle">Workout</h2>
+        </div>
+        <button id="closeModalBtn" class="icon-close" type="button" aria-label="Schließen">&times;</button>
+      </div>
 
-      <div class="player-stage" id="playerStage"></div>
+      <div id="modalVideoStage" class="video-stage"></div>
 
       <div class="modal-body">
-        <div class="modal-meta-row">
-          <div id="modalTags" class="tag-row"></div>
-          <span id="modalAccessBadge" class="access-badge"></span>
-        </div>
-        <h2 id="modalTitle"></h2>
-        <p id="modalDesc" class="modal-desc"></p>
+        <p id="modalDesc" class="body-text"></p>
 
-        <div id="modalSpotifyWrap" class="spotify-bar hidden">
-          <div>
-            <span class="eyebrow" style="margin-bottom:0.15rem;">PASSENDE MUSIK ZUR SESSION</span>
-            <strong id="modalSpotifyLabel">Anna Posch · Studio-Playlist</strong>
+        <div class="modal-tools">
+          <!-- Guided Session Timer -->
+          <div class="tool-box">
+            <span class="eyebrow">STUDIO TIMER</span>
+            <div class="timer-row">
+              <strong id="timerDisplay" class="timer-display">20:00</strong>
+              <div class="timer-btns">
+                <button id="timerToggleBtn" class="btn btn-sm btn-primary" type="button">Start</button>
+                <button id="timerResetBtn" class="btn btn-sm btn-outline" type="button">Reset</button>
+              </div>
+            </div>
           </div>
-          <a id="modalSpotifyLink" class="btn btn-spotify btn-sm" href="#" target="_blank" rel="noopener noreferrer">
-            ▶ Auf Spotify öffnen
-          </a>
-        </div>
 
-        <div id="modalChaptersWrap" class="chapters-wrap hidden">
-          <h3>Ablauf dieser Session</h3>
-          <div id="modalChapters" class="chapters-list"></div>
-        </div>
-
-        <div id="modalLooksWrap" class="looks-wrap">
-          <div class="looks-head">
-            <h3>Shop the Look</h3>
-            <span class="muted small">Outfits &amp; Essentials aus diesem Video</span>
+          <!-- Paired Spotify Playlist -->
+          <div class="tool-box" id="modalSpotifyBox">
+            <span class="eyebrow">PASSENDE PLAYLIST</span>
+            <div class="spotify-pair-row">
+              <strong id="modalSpotifyLabel">April Flow</strong>
+              <a id="modalSpotifyLink" href="#" target="_blank" rel="noopener" class="btn btn-sm btn-outline">Auf Spotify &rarr;</a>
+            </div>
           </div>
-          <div id="modalLooks" class="looks-grid"></div>
+        </div>
+
+        <!-- Shop the Look -->
+        <div id="modalLooksWrap" class="looks-wrap hidden">
+          <span class="eyebrow">SHOP THE LOOK</span>
+          <div id="modalLooksList" class="looks-list"></div>
         </div>
       </div>
     </div>
   </div>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <span>THE POSCHSTYLE STUDIO · Anna Posch, Wien · „Keine Ausreden!“</span>
-      <span class="footer-links">
-        <a href="https://www.instagram.com/poschstyle/" target="_blank" rel="noopener noreferrer">Instagram</a> ·
-        <a href="https://poschstyle.com/" target="_blank" rel="noopener noreferrer">poschstyle.com</a> ·
-        <a href="https://open.spotify.com/user/1121768677?si=BOuJuSaISGiVCGqzKA0l_g" target="_blank" rel="noopener noreferrer">Spotify</a> ·
-        <a href="mailto:info@poschstyle.com">Kontakt</a>
-      </span>
-    </div>
-  </footer>
-
-  <script src="app.js"></script>
+  <script src="app.js" defer></script>
 </body>
 </html>

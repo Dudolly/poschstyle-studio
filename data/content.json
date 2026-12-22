@@ -1,0 +1,273 @@
+{
+  "weeklySchedule": [
+    {
+      "day": "MO",
+      "label": "Montag",
+      "focus": "Morning Reset",
+      "videoId": "yt-QpbkAf2WzwQ",
+      "note": "25 Min Morning Flow"
+    },
+    {
+      "day": "DI",
+      "label": "Dienstag",
+      "focus": "Sculpt & Tone",
+      "videoId": "yt-noNpCcJe35w",
+      "note": "30 Min Step by Step Sculpting"
+    },
+    {
+      "day": "MI",
+      "label": "Mittwoch",
+      "focus": "Quick Core",
+      "videoId": "yt-74ji637Afww",
+      "note": "15 Min Quick Abs"
+    },
+    {
+      "day": "DO",
+      "label": "Donnerstag",
+      "focus": "Power Sculpt",
+      "videoId": "yt-6QgWPCnYgTw",
+      "note": "45 Min Sculpting with Weights"
+    },
+    {
+      "day": "FR",
+      "label": "Freitag",
+      "focus": "HIIT Flow",
+      "videoId": "yt-8zjsOcfl6PY",
+      "note": "25 Min Power HIIT Flow"
+    },
+    {
+      "day": "SA",
+      "label": "Samstag",
+      "focus": "Stretch & Glow",
+      "videoId": "yt-IrUg5rgMOeU",
+      "note": "25 Min Stretch and Tone"
+    },
+    {
+      "day": "SO",
+      "label": "Sonntag",
+      "focus": "Rest & Podcast",
+      "videoId": "yt-Q1YQd4zFoCQ",
+      "note": "20 Min Rest Meditation + ECHT POSCH"
+    }
+  ],
+  "programs": [
+    {
+      "id": "prog-sculpt",
+      "eyebrow": "SIGNATURE PROGRAM",
+      "title": "The Sculpt Edit",
+      "subtitle": "4 Einheiten · Kraft, Definition & Haltung ohne Druck",
+      "coverImage": "images/collect-01.jpg",
+      "videoIds": [
+        "yt-noNpCcJe35w",
+        "yt-UY_h_0pFUnA",
+        "yt-wG5dIi3JOw0",
+        "yt-6QgWPCnYgTw"
+      ]
+    },
+    {
+      "id": "prog-morning",
+      "eyebrow": "DAILY RITUAL",
+      "title": "Morning Consistency",
+      "subtitle": "4 Einheiten · 10–25 Min für deinen klaren Start",
+      "coverImage": "images/collect-04.jpg",
+      "videoIds": [
+        "yt-unsilF1j6wo",
+        "yt-QpbkAf2WzwQ",
+        "yt-vy5l0ArMTq0",
+        "yt-215GtR91FIk"
+      ]
+    },
+    {
+      "id": "prog-calm",
+      "eyebrow": "MINDFUL RESET",
+      "title": "Slow Down & Restore",
+      "subtitle": "4 Einheiten · Dehnung, Atem & Nervensystem-Balance",
+      "coverImage": "images/collect-09.jpg",
+      "videoIds": [
+        "yt-LUyHfYzGyJY",
+        "yt-IrUg5rgMOeU",
+        "yt-Zkow_F808Hc",
+        "yt-Q1YQd4zFoCQ"
+      ]
+    }
+  ],
+  "podcast": {
+    "title": "ECHT POSCH",
+    "subtitle": "Lifestyle, Mental Health & alles, was im echten Leben passiert",
+    "host": "Anna Posch",
+    "description": "Echt Posch by Anna Posch ist wie eine Yogamatte: ein Safe Place, auf dem alles Platz haben darf. Die schönen Momente, die chaotischen, die lustigen und die, über die man sonst nicht so oft spricht. Mal leicht, mal tiefgründig, mal unbequem ehrlich.",
+    "coverImage": "images/echt-posch-cover.jpg",
+    "spotifyShowId": "033sCqPQC5ZAsTlnkNK3Ij",
+    "spotifyUrl": "https://open.spotify.com/show/033sCqPQC5ZAsTlnkNK3Ij",
+    "spotifyEmbedUrl": "https://open.spotify.com/embed/show/033sCqPQC5ZAsTlnkNK3Ij?utm_source=generator&theme=0",
+    "appleUrl": "https://podcasts.apple.com/podcast/id1896879891",
+    "rssUrl": "https://echtposchbyannaposch.podigee.io/feed/mp3",
+    "episodes": [
+      {
+        "title": "Ich packe meinen Koffer",
+        "date": "17. Dez 2026",
+        "duration": "34 Min",
+        "description": "Durch meinen Job aber auch privat verreise ich sehr viel. Tipps, um die richtigen sieben Sachen zu packen, können daher nicht schaden.",
+        "mp3Url": "https://audio.podigee-cdn.net/2679531-m-8430f5fdd9bc6fc32142d5a471871e50.mp3?source=feed",
+        "link": "https://echtposchbyannaposch.podigee.io/22-ich-packe-meinen-koffer"
+      },
+      {
+        "title": "10 Tage Miami",
+        "date": "03. Dez 2026",
+        "duration": "54 Min",
+        "description": "Wenn man wegen einem Yoga Teacher Training auf einen anderen Kontinent fliegt, das Universum sich aber denkt „hex, hex“ und plötzlich alles anders verläuft als geplant.",
+        "mp3Url": "https://audio.podigee-cdn.net/2666941-m-2f1063e3b8c276bbe37b8426fb93c490.mp3?source=feed",
+        "link": "https://echtposchbyannaposch.podigee.io/21-10-tage-miami"
+      },
+      {
+        "title": "Ablehnung",
+        "date": "05. Nov 2026",
+        "duration": "32 Min",
+        "description": "Als Gast bei einem Boxkampf — aber gefühlt stand ich selbst im Ring und alle möglichen Gefühle schlugen plötzlich auf mich ein.",
+        "mp3Url": "https://audio.podigee-cdn.net/2642408-m-e714a1e57e9be10433b67b2eeac9b7b9.mp3?source=feed",
+        "link": "https://echtposchbyannaposch.podigee.io/20-ablehnung"
+      },
+      {
+        "title": "The Struggle is real",
+        "date": "22. Okt 2026",
+        "duration": "34 Min",
+        "description": "Egal was man arbeitet oder wer man ist — ich denke jeder Mensch hat täglich kleine Hürden zu bekämpfen.",
+        "mp3Url": "https://audio.podigee-cdn.net/2625935-m-80405917a1fd4a610a20c60f0106c1d1.mp3?source=feed",
+        "link": "https://echtposchbyannaposch.podigee.io/19-the-struggle-is-real"
+      },
+      {
+        "title": "1 Monat auf Mallorca",
+        "date": "08. Okt 2026",
+        "duration": "41 Min",
+        "description": "Wie schnell kann ein Monat verfliegen und wie viel kann man in nur so kurzer Zeit erleben?",
+        "mp3Url": "https://audio.podigee-cdn.net/2612920-m-3e7af94a55dd98e32698ec4b16486824.mp3?source=feed",
+        "link": "https://echtposchbyannaposch.podigee.io/18-neue-episode"
+      },
+      {
+        "title": "No Big Drama",
+        "date": "24. Sep 2026",
+        "duration": "32 Min",
+        "description": "Heutzutage tendieren wir gerne dazu, dramatischer zu reagieren als nötig — wie wir wieder Ruhe reinbringen.",
+        "mp3Url": "https://audio.podigee-cdn.net/2602083-m-cce602545a543a439d1fcb52a78ecfaa.mp3?source=feed",
+        "link": "https://echtposchbyannaposch.podigee.io/17-neue-episode"
+      },
+      {
+        "title": "Solo",
+        "date": "03. Sep 2026",
+        "duration": "28 Min",
+        "description": "Solo zu sein sollten wir gesellschaftlich definitiv mehr feiern.",
+        "mp3Url": "https://audio.podigee-cdn.net/2585886-m-45dea1dcd38681119cc042086ef2bc20.mp3?source=feed",
+        "link": "https://echtposchbyannaposch.podigee.io/14-neue-episode"
+      },
+      {
+        "title": "Glow Up Plan",
+        "date": "16. Jul 2026",
+        "duration": "32 Min",
+        "description": "Diese 10 Schritte haben mir persönlich dabei geholfen, mich wieder gut zu fühlen, inneren Frieden zu finden und einfach wieder zu strahlen.",
+        "mp3Url": "https://audio.podigee-cdn.net/2546468-m-bcd9feee0fef7560d9351b9e568a36c8.mp3?source=feed",
+        "link": "https://echtposchbyannaposch.podigee.io/7-neue-episode"
+      },
+      {
+        "title": "Unsere Wahrnehmung",
+        "date": "25. Jun 2026",
+        "duration": "30 Min",
+        "description": "Wie nehmen wir uns selbst wahr? Sehen uns andere Menschen mit denselben Augen wie wir uns selbst im Spiegelbild sehen?",
+        "mp3Url": "https://audio.podigee-cdn.net/2516855-m-9d9836c2829b5209e654770026333ba4.mp3?source=feed",
+        "link": "https://echtposchbyannaposch.podigee.io/4-unsere-wahrnemung"
+      }
+    ]
+  },
+  "spotify": {
+    "profileName": "Anna-Maria Posch",
+    "profileUrl": "https://open.spotify.com/user/1121768677",
+    "playlists": [
+      {
+        "id": "1iqM3jO74uN6kIf225Pudr",
+        "title": "April Flow",
+        "mood": "Vinyasa & Morning Flow",
+        "description": "Organische, warme Deep-House- & Electronic-Vibes — Annas beliebteste Flow-Playlist.",
+        "saves": "187 Saves",
+        "url": "https://open.spotify.com/playlist/1iqM3jO74uN6kIf225Pudr",
+        "embedUrl": "https://open.spotify.com/embed/playlist/1iqM3jO74uN6kIf225Pudr?utm_source=generator&theme=0"
+      },
+      {
+        "id": "6QIwyojP7xXR3Eqvfvn7Uz",
+        "title": "Yin Yoga",
+        "mood": "Stretch, Yin & Savasana",
+        "description": "Ruhige Ambient-Klänge zum Runterkommen, tiefen Dehnen und Loslassen am Abend.",
+        "saves": "142 Saves",
+        "url": "https://open.spotify.com/playlist/6QIwyojP7xXR3Eqvfvn7Uz",
+        "embedUrl": "https://open.spotify.com/embed/playlist/6QIwyojP7xXR3Eqvfvn7Uz?utm_source=generator&theme=0"
+      },
+      {
+        "id": "3Kb0uS9rodfxSUtbA0g5bH",
+        "title": "We Move",
+        "mood": "Dynamic & Core",
+        "description": "Cinematic Electronic & treibender Rhythmus für Fokus, Core-Sessions und dynamische Flows.",
+        "saves": "107 Saves",
+        "url": "https://open.spotify.com/playlist/3Kb0uS9rodfxSUtbA0g5bH",
+        "embedUrl": "https://open.spotify.com/embed/playlist/3Kb0uS9rodfxSUtbA0g5bH?utm_source=generator&theme=0"
+      },
+      {
+        "id": "03H5yfyXNIH4hbSDjkX8Zf",
+        "title": "New Baseline",
+        "mood": "Power Yoga & Sculpt",
+        "description": "Melodic House & kraftvolle Beats für Power Yoga, Sculpting with Weights und Sweat Sessions.",
+        "saves": "103 Saves",
+        "url": "https://open.spotify.com/playlist/03H5yfyXNIH4hbSDjkX8Zf",
+        "embedUrl": "https://open.spotify.com/embed/playlist/03H5yfyXNIH4hbSDjkX8Zf?utm_source=generator&theme=0"
+      },
+      {
+        "id": "1GctdjPscTcT3v5f6yYMPe",
+        "title": "Flow Now 23",
+        "mood": "Full Body Flow",
+        "description": "Fließende Electronic-Sounds für mühelose Übergänge auf der Matte.",
+        "saves": "73 Saves",
+        "url": "https://open.spotify.com/playlist/1GctdjPscTcT3v5f6yYMPe",
+        "embedUrl": "https://open.spotify.com/embed/playlist/1GctdjPscTcT3v5f6yYMPe?utm_source=generator&theme=0"
+      }
+    ]
+  },
+  "gallery": [
+    {
+      "src": "images/collect-01.jpg",
+      "alt": "Anna Posch Yoga Studio Editorial"
+    },
+    {
+      "src": "images/collect-02.jpg",
+      "alt": "Anna Posch Dynamic Flow"
+    },
+    {
+      "src": "images/collect-03.jpg",
+      "alt": "Anna Posch Morning Practice"
+    },
+    {
+      "src": "images/collect-04.jpg",
+      "alt": "Anna Posch Mindful Movement"
+    },
+    {
+      "src": "images/collect-05.jpg",
+      "alt": "Anna Posch Stretch & Balance"
+    },
+    {
+      "src": "images/collect-06.jpg",
+      "alt": "Anna Posch Power Sculpt"
+    },
+    {
+      "src": "images/collect-07.jpg",
+      "alt": "Anna Posch Editorial Light"
+    },
+    {
+      "src": "images/collect-08.jpg",
+      "alt": "Anna Posch Studio Atmosphere"
+    },
+    {
+      "src": "images/collect-09.jpg",
+      "alt": "Anna Posch Calm & Stillness"
+    },
+    {
+      "src": "images/collect-10.jpg",
+      "alt": "Anna Posch Movement Portrait"
+    }
+  ]
+}
