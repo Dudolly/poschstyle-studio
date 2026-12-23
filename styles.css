@@ -76,7 +76,7 @@ h1 em { font-style: italic; font-weight: 400; color: var(--accent); }
   height: 68px;
   gap: 16px;
 }
-.brand { display: flex; flex-direction: column; line-height: 1.05; }
+.brand { display: flex; flex-direction: column; align-items: center; text-align: center; line-height: 1.05; }
 .brand-title {
   font-family: var(--serif);
   font-size: clamp(0.95rem, 3.2vw, 1.25rem);
